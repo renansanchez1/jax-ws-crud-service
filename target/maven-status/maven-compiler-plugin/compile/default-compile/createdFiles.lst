@@ -1,0 +1,7 @@
+br\edu\ifms\servico\dao\ProjetoDao.class
+br\edu\ifms\servico\util\Conexao.class
+br\edu\ifms\servico\dao\ProjetoImpl.class
+br\edu\ifms\modelo\Projeto.class
+br\edu\ifms\servico\App.class
+br\edu\ifms\servico\servico\ProjetoSEI.class
+br\edu\ifms\servico\servico\ProjetoSIB.class
